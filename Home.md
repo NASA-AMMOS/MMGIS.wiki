@@ -1,7 +1,7 @@
 # MMGIS
 Multi-Mission Geographical Information System is a configurable map and data viewer for the web.  
 
-Please see the README.md first, as it's more likely to be up to date than this page.
+**Please see the README.md first, as it's more likely to be up to date than this page.**
 
 ## Resources
 * [Configure](Configure)  
