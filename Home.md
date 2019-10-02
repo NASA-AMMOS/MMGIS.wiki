@@ -1,6 +1,8 @@
 # MMGIS
 Multi-Mission Geographical Information System is a configurable map and data viewer for the web.  
 
+Please see the README.md first, as it's more likely to be up to date than this page.
+
 ## Resources
 * [Configure](Configure)  
 * [Tools](Tools)
@@ -43,4 +45,4 @@ _Possible Problems:_
 ## Setting Up
 MMGIS already comes with a simple sample mission called `Test` which is accessible in browser from `[path]/MMGIS` and then clicking on the `Test` mission.  
 
-In order to set up your own missions, navigate to `[path]/MMGIS/config` and either modify `Test` or create a `New Mission`. For instructions on how to use the configuration page visit the [Config Wiki](Config).
+In order to set up your own missions, navigate to `[path]/MMGIS/configure` and either modify `Test` or create a `New Mission`. For instructions on how to use the configuration page visit the [Configure Wiki](Configure).
