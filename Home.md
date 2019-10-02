@@ -2,7 +2,7 @@
 Multi-Mission Geographical Information System is a configurable map and data viewer for the web.  
 
 ## Resources
-* [Config](Config)  
+* [Configure](Configure)  
 * [Tools](Tools)
 * Usage
 * [Development](Development)
